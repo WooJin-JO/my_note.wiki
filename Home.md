@@ -25,8 +25,12 @@
 1. 노트 색 변경(노랑 -> 분홍)
 >* memories-view.html의 style에서 paper-material.note의 background-color를 핑크로 변경 메모 가독성을 위해서 상단 header보다 밝은 분홍색
 1. 노트 번호 나오도록 수정
+>* memories-view.html에서 (#{{item.id}})으로 SQLite의 id 정보를 받아와서 메모의 번호가 보이도록 수정
 1. 노트 저장 시간 나오도록 수정
+>* memories-view.html에서 TIME : {{item.created}}으로 SQLite의 created(생성시간) 정보를 받아와서 메모의 번호가 보이도록 수정
 1. 탭에 아이콘 추가
+>* webcomponents에서 찾았습니다. (참고:https://www.webcomponents.org/element/PolymerElements/iron-icons/demo/demo/index.html
+)
 1. 노트 페이지 하단에 현재 시간 나오도록 시계 추가
 1. 타이머 페이지 추가
 1. 타이머페이지에 스탑워치 추가
