@@ -21,10 +21,9 @@
 1. 달력
 >* webcomponents에서 찾았습니다 (참고:https://www.webcomponents.org/element/bendavis78/paper-date-picker)
 1. 상단 header 색 변경(파랑 -> 분홍)
->* 남자는 핑크 my-app.html에서 style에서 --app-primary-color를 변경
+>* 남자는 핑크 my-app.html의 style에서 --app-primary-color를 변경
 1. 노트 색 변경(노랑 -> 분홍)
->* 
-1. 노트 글자색 검정으로 변경
+>* memories-view.html의 style에서 paper-material.note의 background-color를 핑크로 변경 메모 가독성을 위해서 상단 header보다 밝은 분홍색
 1. 노트 번호 나오도록 수정
 1. 노트 저장 시간 나오도록 수정
 1. 탭에 아이콘 추가
