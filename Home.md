@@ -8,7 +8,7 @@
 ![weather](https://raw.githubusercontent.com/WooJin-JO/my_note/master/images/weather.png)
 
 
-### 구현기능
+# 구현기능
 ## 기본구현
 1. 노트쓰기
    1. webcomponents에서 선택한 editor로 쓰기 구현
