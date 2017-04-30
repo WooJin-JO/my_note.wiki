@@ -27,6 +27,9 @@
    1. index.html의 style의 body를 수정하여 배경으로 미니언즈 이미지가 나옵니다.
 1. 노트 색 변경(노랑 -> 분홍)
    1. memories-view.html의 style에서 paper-material.note의 background-color를 핑크로 변경 메모 가독성을 위해서 상단 header보다 밝은 분홍색
+1. 노트 글자색 변경
+   1. shared-styles.html에서 style .card부분을 수정하여 글자색 변경
+   1. 기존 #757575(회색계열)에서 #000000(검정)으로 수정
 1. 노트 번호 나오도록 수정
    1. memories-view.html에서 (#{{item.id}})으로 SQLite의 id 정보를 받아와서 메모의 번호가 보이도록 수정
 1. 노트 저장 시간 나오도록 수정
