@@ -9,6 +9,7 @@
 
 
 ### 구현기능
+## 기본구현
 1. 노트쓰기
    1. webcomponents에서 선택한 editor로 쓰기 구현
    1. (참고:https://www.webcomponents.org/element/filipproch/medium-editor-element)
@@ -19,7 +20,7 @@
    1. 카드의 형태로 자동으로 변환하여 줍니다
    1. (참고:https://www.w3schools.com/w3css/w3css_cards.asp)
 ***
-
+## 추가구현
 1. 탭 구현
    1. 화면이 작아지면 탭이 사라지며 버튼으로 활성화 가능
 1. 달력
